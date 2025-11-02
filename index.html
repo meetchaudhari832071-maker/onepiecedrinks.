@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>one piece drinks </title>
+    <!-- Montserrat font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(to bottom, #d0f0fd 0%, #ffffff 100%);
+            margin: 0;
+            padding: 0;
+            color: #222;
+            min-height: 100vh;
+        }
+
+        header {
+            background: #0073e6;
+            padding: 30px 20px;
+            text-align: center;
+            font-size: 3.2rem;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: 2px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 8px rgba(0, 115, 230, 0.4);
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 40px auto 80px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            color: #0073e6;
+            font-weight: 700;
+            margin-bottom: 30px;
+            border-bottom: 4px solid #00a9ff;
+            padding-bottom: 8px;
+            font-size: 2.4rem;
+            letter-spacing: 1.2px;
+        }
+
+        /* Grid for beverages */
+        .beverage-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 35px;
+        }
+
+        .beverage-card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,115,230,0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .beverage-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 14px 25px rgba(0,115,230,0.3);
+        }
+
+        .bev-image {
+            max-height: 240px;
+            object-fit: contain;
+            margin-bottom: 18px;
+            width: 100%;
+            max-width: 180px;
+            filter: drop-shadow(0 2px 3px rgba(0,0,0,0.15));
+        }
+
+        .bev-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #005bb5;
+            text-align: center;
+            letter-spacing: 0.8px;
+        }
+
+        .bev-description {
+            font-size: 1rem;
+            text-align: center;
+            color: #555;
+            line-height: 1.5;
+            padding: 0 10px;
+            flex-grow: 1;
+        }
+
+        /* Footer */
+        footer {
+            background: #005bb5;
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+            font-size: 1rem;
+            letter-spacing: 0.8px;
+            box-shadow: 0 -3px 10px rgba(0, 91, 181, 0.6);
+        }
+
+        @media (max-width: 600px) {
+            header {
+                font-size: 2.2rem;
+            }
+            .bev-title {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    One piece drinks
+</header>
+
+<main>
+    <h2>Our Refreshing Beverage Collection</h2>
+    <div class="beverage-grid">
+
+        <!-- Pepsi -->
+        <article class="beverage-card">
+            <img 
+                class="bev-image" 
+                src="https://images.pexels.com/photos/3819969/pexels-photo-3819969.jpeg" 
+                alt="Pepsi Can" />
+            <h3 class="bev-title">Pepsi</h3>
+            <p class="bev-description">
+                Pepsi is a sweet, carbonated cola known for its refreshing and bold flavor. A classic favorite worldwide for all occasions.
+            </p>
+        </article>
+
+        <!-- Pepsi Bottle -->
+        <article class="beverage-card">
+            <img 
+                class="bev-image" 
+                src="https://images.pexels.com/photos/9513105/pexels-photo-9513105.jpeg" 
+                alt="Pepsi Bottle" />
+            <h3 class="bev-title">Pepsi Bottle</h3>
+            <p class="bev-description">
+                The iconic Pepsi bottle delivers the same beloved taste in a convenient bottle, great for on-the-go refreshment.
+            </p>
+        </article>
+
+        <!-- Mirinda -->
+        <article class="beverage-card">
+            <img 
+                class="bev-image" 
+                src="https://images.pexels.com/photos/11659577/pexels-photo-11659577.jpeg" 
+                alt="Mirinda Bottle" />
+            <h3 class="bev-title">Mirinda</h3>
+            <p class="bev-description">
+                Mirinda bursts with bold orange flavor and lively fizz, perfect for anyone craving a fruity, tangy treat.
+            </p>
+        </article>
+
+        <!-- Mountain Dew -->
+        <article class="beverage-card">
+            <img 
+                class="bev-image" 
+                src="https://images.pexels.com/photos/18297528/pexels-photo-18297528.jpeg" 
+                alt="Mountain Dew Can" />
+            <h3 class="bev-title">Mountain Dew</h3>
+            <p class="bev-description">
+                Mountain Dew is a citrus-flavored soda with an exhilarating zest and high energy appeal for active lifestyles.
+            </p>
+        </article>
+
+        <!-- Aquafina -->
+        <article class="beverage-card">
+            <img 
+                class="bev-image" 
+                src="https://images.pexels.com/photos/9258335/pexels-photo-9258335.jpeg" 
+                alt="Aquafina Bottle" />
+            <h3 class="bev-title">Aquafina</h3>
+            <p class="bev-description">
+                Aquafina offers pure, crisp bottled water, ensuring hydration with essential freshness and quality.
+            </p>
+        </article>
+
+        <!-- Lipton Ice Tea -->
+        <article class="beverage-card">
+            <img 
+                class="bev-image" 
+                src="https://images.pexels.com/photos/9280241/pexels-photo-9280241.jpeg" 
+                alt="Lipton Ice Tea Bottle" />
+            <h3 class="bev-title">Lipton Ice Tea</h3>
+            <p class="bev-description">
+                Lipton Ice Tea blends refreshing tea with citrus flavors for a light, revitalizing drink anytime.
+            </p>
+        </article>
+
+        <!-- 7UP -->
+        <article class="beverage-card">
+            <img 
+                class="bev-image" 
+                src="https://images.pexels.com/photos/14247881/pexels-photo-14247881.jpeg" 
+                alt="7UP Can" />
+            <h3 class="bev-title">7UP</h3>
+            <p class="bev-description">
+                7UP is a crisp lemon-lime soda with a perfectly balanced taste that instantly refreshes your palate.
+            </p>
+        </article>
+
+        <!-- Gatorade -->
+        <article class="beverage-card">
+            <img 
+                class="bev-image" 
+                src="https://images.pexels.com/photos/34531951/pexels-photo-34531951.jpeg" 
+                alt="Gatorade Bottle" />
+            <h3 class="bev-title">Gatorade</h3>
+            <p class="bev-description">
+                Designed for athletes, Gatorade replenishes electrolytes and hydration with great flavors and energy.
+            </p>
+        </article>
+
+        <!-- Schweppes -->
+        <article class="beverage-card">
+            <img 
+                class="bev-image" 
+                src="https://images.pexels.com/photos/34420890/pexels-photo-34420890.jpeg" 
+                alt="Schweppes Lemon" />
+            <h3 class="bev-title">Schweppes</h3>
+            <p class="bev-description">
+                Schweppes sparkling beverages offer a refined, bubbly sensation, perfect as a mixer or standalone delight.
+            </p>
+        </article>
+
+        <!-- Fanta -->
+        <article class="beverage-card">
+            <img 
+                class="bev-image" 
+                src="https://images.pexels.com/photos/17408558/pexels-photo-17408558.jpeg" 
+                alt="Fanta Bottle" />
+            <h3 class="bev-title">Fanta</h3>
+            <p class="bev-description">
+                Fanta is known for its bright orange flavor and invigorating sweetness that excites every taste bud.
+            </p>
+        </article>
+
+        <!-- Mountain Dew Bottle -->
+        <article class="beverage-card">
+            <img 
+                class="bev-image" 
+                src="https://images.pexels.com/photos/2795026/pexels-photo-2795026.jpeg" 
+                alt="Mountain Dew Bottle" />
+            <h3 class="bev-title">Mountain Dew Bottle</h3>
+            <p class="bev-description">
+                Enjoy the bold citrus punch and energizing flavor of Mountain Dew in convenient plastic bottle packaging.
+            </p>
+        </article>
+
+        <!-- Additional assorted bottles (like Sunkist, Nestea, etc.) -->
+        <article class="beverage-card">
+            <img 
+                class="bev-image" 
+                src="https://images.pexels.com/photos/34516941/pexels-photo-34516941.jpeg" 
+                alt="Sunkist Orange Soda" />
+            <h3 class="bev-title">Sunkist Orange Soda</h3>
+            <p class="bev-description">
+                Sunkist delivers a sweet and tangy orange soda experience that is irresistibly refreshing and bubbly.
+            </p>
+        </article>
+
+        <article class="beverage-card">
+            <img
+                class="bev-image"
+                src="https://images.pexels.com/photos/2672942/pexels-photo-2672942.jpeg"
+                alt="Nestea Bottle"
+            />
+            <h3 class="bev-title">Nestea</h3>
+            <p class="bev-description">
+                Nestea combines rich tea flavors with a subtle sweetness that quenches thirst and revitalizes instantly.
+            </p>
+        </article>
+
+    </div>
+</main>
+
+<footer><footer style="background:#222; color:white; padding:10px; text-align:center;">
+    📍 <a href="https://maps.app.goo.gl/m5LB3dX2sssiW1ue7" target="_blank" style="color:#00eaff;">
+        vyara, Gujarat
+    </a>
+</footer>
+
+    &copy; 2024 Beverage Delight. All rights reserved.
+</footer>
+
+</body>
+</html>
